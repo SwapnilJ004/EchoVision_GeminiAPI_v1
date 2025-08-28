@@ -1,0 +1,6 @@
+Chair
+Stone
+Wires
+Pole
+Street Light
+Table
